@@ -93,4 +93,4 @@ Full-stack hardware prototyping, low-level telemetry pipelines, geospatial softw
 | :---: | :---: | :---: |
 | ![Foray 1](b.4_foray_gtm_playbooks/b4_foray_01.png) | ![Foray 2](b.4_foray_gtm_playbooks/b4_foray_02.png) | ![Foray 3](b.4_foray_gtm_playbooks/b4_foray_03.png) |
 
-* **Artifacts:** [Foray Commercial GTM Playbook Report & Presentation ]( [Foray Bioscience Deliverables.docx](https://github.com/user-attachments/files/35649974/Foray.Bioscience.Deliverables.docx)|[Asset Playbook Detailed.docx](https://github.com/user-attachments/files/35649996/Asset.Playbook.Detailed.docx)| )
+* **Artifacts:** [Foray Commercial GTM Playbook Report]( [Foray Bioscience Deliverables.docx](https://github.com/user-attachments/files/35649974/Foray.Bioscience.Deliverables.docx)|[Asset Playbook Detailed.docx](https://github.com/user-attachments/files/35649996/Asset.Playbook.Detailed.docx))
