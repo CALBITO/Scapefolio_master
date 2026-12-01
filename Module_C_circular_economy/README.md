@@ -27,8 +27,7 @@ Chemo-enzymatic biomanufacturing, municipal solid waste logistics, and closed-lo
 * **Metric:** Identified high-efficiency intervention points (PAYT and decentralized in-vessel composting) capable of **reducing trash tonnage by up to 20%** at minimal household cost.
   
 * Additional reports these metrics were derived from found here:*
-* **Artifacts:** [SIRC Municipal Infrastructure & Logistics Report](https://docs.google.com/document/d/1YcS1PKNkGH8Nm85TaDoHkCiUB6XyScXKLzRNTK7fgXU/edit?usp=sharing)
-* [GMT Logistics Report](https://docs.google.com/document/d/11WsdI1yHqDNvB-asLBB5M0nQpEC6L6hVaHw0nhPMou8/edit?usp=sharing)
+* **Artifacts:** [SIRC Municipal Infrastructure & Logistics Report](https://docs.google.com/document/d/1YcS1PKNkGH8Nm85TaDoHkCiUB6XyScXKLzRNTK7fgXU/edit?usp=sharing) | [GMT Logistics Report](https://docs.google.com/document/d/11WsdI1yHqDNvB-asLBB5M0nQpEC6L6hVaHw0nhPMou8/edit?usp=sharing)
 
 ---
 
