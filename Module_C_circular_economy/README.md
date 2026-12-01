@@ -25,6 +25,10 @@ Chemo-enzymatic biomanufacturing, municipal solid waste logistics, and closed-lo
 * **Problem:** Municipal waste management is constrained by high-CapEx processing plants, single-stream recycling contamination, and a lack of decentralized diversion strategies.
 * **Method:** Evaluated industrial composting via a heat-mapped Multi-Criteria Decision Matrix (MCDM) and mapped Wellesley's municipal solid waste (MSW) streams using a logistical Sankey flow model.
 * **Metric:** Identified high-efficiency intervention points (PAYT and decentralized in-vessel composting) capable of **reducing trash tonnage by up to 20%** at minimal household cost.
+  
+* Additional reports these metrics were derived from found here:*
+* **Artifacts:** [SIRC Municipal Infrastructure & Logistics Report](https://docs.google.com/document/d/1YcS1PKNkGH8Nm85TaDoHkCiUB6XyScXKLzRNTK7fgXU/edit?usp=sharing)
+* [GMT Logistics Report](https://docs.google.com/document/d/11WsdI1yHqDNvB-asLBB5M0nQpEC6L6hVaHw0nhPMou8/edit?usp=sharing)
 
 ---
 
