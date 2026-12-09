@@ -67,7 +67,7 @@ Full-stack hardware prototyping, low-level telemetry pipelines, geospatial softw
 * **Metric:** Presented at **IEEE GHTC**, field-tested in international clinics, reduced target hardware manufacturing costs by **>60%**, and compiled cross-project IEEE correlation matrices for open-source integration - can find my personal assumption text and spread sheet that references these Global projets here
 
 * **Artifacts:** [ Assumption Test Report ](https://docs.google.com/document/d/1O6hp09mSJVFMjBeIZbs_cvy9WybHRFCp-pRvCOarA8M/edit?usp=sharing) | [IEEE Projects Correlation Spreadsheet](https://docs.google.com/spreadsheets/d/1qntDF5TTVilix21jgG7XjPOEYjFdqyvZ/edit?usp=sharing)
-* 
+  
 ### Embedded Systems & Telemetry Parsing — *Soft Sys C-Struct Architecture*
 ![DPOAE Pipeline](b.3_systems_pipelines/b3_dpoae_pipeline_01.png)
 * **Problem:** Raw edge audio samples and diagnostic metrics lack structured transport schemas, causing memory corruption and parsing bottlenecks during backend transmission.
