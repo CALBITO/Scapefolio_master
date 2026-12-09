@@ -66,8 +66,8 @@ Full-stack hardware prototyping, low-level telemetry pipelines, geospatial softw
 * **Method:** Co-designed an STM32-based diagnostic device with custom 3D CAD ear-probe shells, a guided mobile UI for probe fitment/noise thresholds, and international clinical workflows with Solar Ear x Guatemala.
 * **Metric:** Presented at **IEEE GHTC**, field-tested in international clinics, reduced target hardware manufacturing costs by **>60%**, and compiled cross-project IEEE correlation matrices for open-source integration - can find my personal assumption text and spread sheet that references these Global projets here
 
-* * **Artifacts:** [IEEE Correlation & Assumption Test Report] [IEEE Projects Correlation Spreadsheet] |(https://docs.google.com/spreadsheets/u/0/d/1qntDF5TTVilix21jgG7XjPOEYjFdqyvZ/edit)| [(https://docs.google.com/document/d/1O6hp09mSJVFMjBeIZbs_cvy9WybHRFCp-pRvCOarA8M/edit?usp=sharing)]
-
+* **Artifacts:** [ Assumption Test Report ](https://docs.google.com/document/d/1O6hp09mSJVFMjBeIZbs_cvy9WybHRFCp-pRvCOarA8M/edit?usp=sharing) | [IEEE Projects Correlation Spreadsheet](https://docs.google.com/spreadsheets/d/1qntDF5TTVilix21jgG7XjPOEYjFdqyvZ/edit?usp=sharing)
+* 
 ### Embedded Systems & Telemetry Parsing — *Soft Sys C-Struct Architecture*
 ![DPOAE Pipeline](b.3_systems_pipelines/b3_dpoae_pipeline_01.png)
 * **Problem:** Raw edge audio samples and diagnostic metrics lack structured transport schemas, causing memory corruption and parsing bottlenecks during backend transmission.
@@ -78,7 +78,7 @@ Full-stack hardware prototyping, low-level telemetry pipelines, geospatial softw
 
 ## `b.4_foray_gtm_playbooks/` — Plant Tissue Culture & Commercial GTM Playbooks
 
-### Wet-Lab Assay Validation & Commercial GTM Playbook — *Foray*
+### Wet-Lab Assay Validation VIA Babson Biotech & Commercial GTM Playbook — *Foray*
 ![Biotech Wet-Lab](b.4_foray_gtm_playbooks/b4_biotech_01.png)
 
 * **Left:** Precision micropipetting for tissue culture reagent dosing.
